@@ -13,7 +13,7 @@ Este repositorio publica el sitio en [oss.coderic.org](https://oss.coderic.org/)
 
 Distribución Fedora para desarrolladores. Código: [Coderic/CodericOS](https://github.com/Coderic/CodericOS).
 
-El repositorio DNF se publica en `https://oss.coderic.org/CodericOS/` cuando el índice esté listo (p. ej. `…/CodericOS/45/$basearch/`).
+Canal DNF: `https://oss.coderic.org/codericos-packages/45/$basearch/` ([Coderic/codericos-packages](https://github.com/Coderic/codericos-packages)).
 
 ## Demos de Coderic Hub
 
