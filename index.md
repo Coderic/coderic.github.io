@@ -13,7 +13,7 @@ La documentación institucional y técnica está en [docs.coderic.org](https://d
 
 Distribución Fedora para desarrolladores. El código está en [Coderic/CodericOS](https://github.com/Coderic/CodericOS).
 
-El repositorio DNF se publicará en [oss.coderic.org/CodericOS/](https://oss.coderic.org/CodericOS/) cuando el índice esté listo.
+Canal DNF: [oss.coderic.org/codericos-packages/](https://oss.coderic.org/codericos-packages/) ([Coderic/codericos-packages](https://github.com/Coderic/codericos-packages)).
 
 ## Demos de Coderic Hub
 
